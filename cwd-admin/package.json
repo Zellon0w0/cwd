@@ -1,6 +1,6 @@
 {
   "name": "cwd-admin",
-  "version": "0.1.13",
+  "version": "0.2.2",
   "type": "module",
   "scripts": {
     "dev": "vite --host 0.0.0.0",

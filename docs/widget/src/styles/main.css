@@ -236,7 +236,7 @@
 .cwd-emotion-popover {
   position: absolute;
   left: 0;
-  bottom: calc(100% + 8px);
+  top: calc(100% + 8px);
   z-index: 20;
   width: min(360px, calc(100vw - 48px));
   max-height: 300px;
@@ -333,6 +333,7 @@
 @media (max-width: 640px) {
   .cwd-emotion-popover {
     position: fixed;
+    top: auto;
     left: 12px;
     right: 12px;
     bottom: 12px;
@@ -358,6 +359,25 @@
   justify-content: flex-end;
   margin-top: 16px;
   gap: 10px;
+}
+
+.cwd-turnstile-container {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+  min-height: 65px;
+  margin-top: 16px;
+}
+
+.cwd-reply-turnstile-container {
+  margin-top: 12px;
+}
+
+.cwd-turnstile-error {
+  align-items: center;
+  min-height: 40px;
+  color: var(--cwd-error, #cf222e);
+  font-size: 12px;
 }
 
 .cwd-btn {
